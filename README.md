@@ -14,6 +14,7 @@ Computer Science student focused on building a solid foundation in software deve
 - C
 - Python
 - Java
+- SQL
 - Git & GitHub
 
 ### Current focus

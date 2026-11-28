@@ -1,24 +1,16 @@
-# Hi, I'm Daniel 👋
+### Hi, I'm Daniel 👋
 
-Computer Science student focused on building a solid foundation in software development through practical projects and continuous learning.
+Computer Science student at **UFV (Federal University of Viçosa)** focused on **Back-end Development, Databases, and Workflow Automation** through hands-on projects and academic research[cite: 3].
 
-### Currently learning
+#### 🚀 What I'm currently working on
+- **Software Architecture & Back-end:** Modeling relational databases, building REST APIs, and containerizing applications with **Docker**[cite: 3].
+- **Intelligent Automation:** Developing automated data pipelines using **n8n**, **Python**, and **LLMs**[cite: 3].
+- **Data Analysis & Research:** Supporting data structuring and IT infrastructure for geoprocessing research at UFV[cite: 3].
 
-- Software Development
-- Python
-- Git & GitHub
-- Backend fundamentals
+#### 🛠️ Tech Stack
+- **Languages:** Python, Java, C, JavaScript, SQL, Verilog[cite: 3]
+- **Back-end, Data & DevOps:** Docker, MySQL, REST APIs, n8n, Linux, Git & GitHub[cite: 3]
 
-### Technologies
-
-- C
-- Python
-- Java
-- SQL
-- Git & GitHub
-
-### Current focus
-
-I'm currently strengthening my software development skills by combining computer science fundamentals with hands-on projects.
-
-As I progress, I'll be sharing my studies and projects here.
+#### 📫 Connect with me
+- **LinkedIn:** [linkedin.com/in/danielmmelo](https://www.linkedin.com/in/danielmmelo)[cite: 3]
+- **Email:** contato.danielmoura@gmail.com[cite: 3]
